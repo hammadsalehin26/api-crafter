@@ -1,0 +1,26 @@
+{
+  "name": "api-crafter",                  // Unique, descriptive project name suitable for GitHub
+  "version": "1.0.0",                     // Initial release version
+  "description": "A RESTful API implementation using Express, MongoDB, and EJS templating. Supports CRUD operations on articles with full and partial updates.", 
+  "main": "index.js",                      // Entry point for the application
+  "scripts": {
+    "start": "node index.js",              // Start the server via Node.js
+    "test": "echo \"Error: no test specified\" && exit 1"  // Placeholder test script
+  },
+  "keywords": [
+    "REST", 
+    "API", 
+    "Express", 
+    "MongoDB", 
+    "EJS", 
+    "CRUD"
+  ],
+  "author": "Hammad Salehin",             // Maintainer or creator of the project
+  "license": "ISC",                        // Open-source license type
+  "dependencies": {
+    "body-parser": "^1.18.3",             // Middleware to parse incoming request bodies
+    "ejs": "^2.6.1",                       // Template engine for rendering dynamic content
+    "express": "^4.16.4",                  // Web framework for building RESTful endpoints
+    "mongoose": "^5.4.0"                   // ODM for MongoDB to handle schemas and queries efficiently
+  }
+}
